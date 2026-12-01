@@ -7,7 +7,7 @@
   - [CompTIA Security+ Certificate](https://www.credly.com/badges/ee248e74-ab6f-4333-9c52-fa22e3722a44/public_url)
   - [CompTIA A+ Certificate](https://www.credly.com/badges/795a7d96-dfcf-401d-aa34-b3b27125a101/public_url)
   - [Google Cybersecurity Specialization Certificate](https://www.coursera.org/account/accomplishments/specialization/RUZEVJH8K5A5)
-  - WIP - AWS Certified Solutions Architect
+  - Cisco CCNA expected March 2027
 
 <h2>👨‍💻 Hands-On Projects!!! </h2>
 
