@@ -1,6 +1,6 @@
-<h1>Glad you made it here! I'm Justin! </h1>
+<h1>Hi, I'm Justin Walker!</h1>
 
-<b>With a joyful curiosity for all things tech, I am an avid learner in the dynamic world of technology. I'm thrilled by the endless possibilities of complex data systems and solving technical obstacles others experience. My journey in this field is driven by a passion for discovery and a desire to make a positive impact in a forward-thinking company. I am eager to bring my enthusiasm and skills to a team that values innovation and collaboration, where I can contribute to creating seamless, secure technology experiences and spread the joy of technology!</b>
+<b>I monitor and troubleshoot enterprise infrastructure for 10,000+ users across 115 airport locations at Allegiant Travel Company. This portfolio showcases my hands-on experience and projects focused on networking, data center operations, and infrastructure management. It highlights my work with home lab environments, network services, system monitoring alongside additional cybersecurity labs.</b>
 
 <h2>👨‍💻 Certifications</h2>
 
@@ -28,18 +28,3 @@
 [<img align="left" alt="JoshMadakor | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
 
 [linkedin]: https://www.linkedin.com/in/justin-walker-8b832b2a9/
-
-<!--
-**joshmadakor1/joshmadakor1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
