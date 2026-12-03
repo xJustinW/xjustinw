@@ -11,17 +11,12 @@
 
 <h2>👨‍💻 Hands-On Projects!!! </h2>
 
-  - WIP - [Wazzuh + TheHive SOAR Integration Project](https://github.com/xJustinW/SOAR-Implementation)
   - [Splunk Enterprise Home Lab](https://github.com/xJustinW/Splunk-Home-Lab)
   - [Malware Analysis Lab](https://github.com/xJustinW/Malware-Analysis-Lab)
   - [Home Lab: Personal DNS Server](https://github.com/xJustinW/AD-Block-DNS-Server)
   - [Windows Server + Active Directory Installation](https://github.com/xJustinW/Windows-Server-and-Active-Directory)
-  - [Toy Store Audit Simulation](https://github.com/xJustinW/Toy-Store-Audit-Simulation)
   - [SQL Queries: Applying Filters](https://github.com/xJustinW/SQL-Queries-Applying-Filters)
   - [Python: Using Algorithms For File Updates](https://github.com/xJustinW/Python-And-Algorithms)
-  - [Incident Report Analysis](https://github.com/xJustinW/Incident-Report-Analysis)
-  - [Vulnerability Assessment Report](https://github.com/xJustinW/Vulnerability-Assessment)
-
 
 <h2> 🤳 Connect with me:</h2>
 
