@@ -1,25 +1,32 @@
-<h1>Hi, I'm Justin Walker!</h1>
+# Hi, I'm Justin Walker
 
-<b>I monitor and troubleshoot enterprise infrastructure for 10,000+ users across 115 airport locations at Allegiant Travel Company. This portfolio showcases my hands-on experience and projects focused on networking, data center operations, and infrastructure management. It highlights my work with home lab environments, network services, system monitoring alongside additional cybersecurity labs.</b>
+I work in the network operations center (NOC) at Allegiant Travel Company, where I monitor and troubleshoot infrastructure for 10,000+ users across 117 airport locations. When a site goes down, I find out which devices are affected and whether the cause is weather, the internet provider or failed hardware.
 
-<h2>👨‍💻 Certifications</h2>
+My focus is networking and data center operations, and I'm studying for the CCNA.
 
-  - [CompTIA Security+ Certificate](https://www.credly.com/badges/ee248e74-ab6f-4333-9c52-fa22e3722a44/public_url)
-  - [CompTIA A+ Certificate](https://www.credly.com/badges/795a7d96-dfcf-401d-aa34-b3b27125a101/public_url)
-  - [Google Cybersecurity Specialization Certificate](https://www.coursera.org/account/accomplishments/specialization/RUZEVJH8K5A5)
-  - Cisco CCNA expected March 2027
+## Certifications
 
-<h2>👨‍💻 Hands-On Projects!!! </h2>
+- **Cisco CCNA:** in progress, expected March 2027
+- [CompTIA A+](https://www.credly.com/badges/795a7d96-dfcf-401d-aa34-b3b27125a101/public_url)
+- [CompTIA Security+](https://www.credly.com/badges/ee248e74-ab6f-4333-9c52-fa22e3722a44/public_url)
+- [Google Cybersecurity Certificate](https://www.coursera.org/account/accomplishments/specialization/RUZEVJH8K5A5)
 
-  - [Splunk Enterprise Home Lab](https://github.com/xJustinW/Splunk-Home-Lab)
-  - [Malware Analysis Lab](https://github.com/xJustinW/Malware-Analysis-Lab)
-  - [Home Lab: Personal DNS Server](https://github.com/xJustinW/AD-Block-DNS-Server)
-  - [Windows Server + Active Directory Installation](https://github.com/xJustinW/Windows-Server-and-Active-Directory)
-  - [SQL Queries: Applying Filters](https://github.com/xJustinW/SQL-Queries-Applying-Filters)
-  - [Python: Using Algorithms For File Updates](https://github.com/xJustinW/Python-And-Algorithms)
+## Networking and systems projects
 
-<h2> 🤳 Connect with me:</h2>
+- **[Home Lab: Personal DNS Server](https://github.com/xJustinW/Home-Lab-DNS-Server):** I installed AdGuard Home on a Raspberry Pi 5 over SSH to filter DNS at home, then used Wireshark to compare DNS responses before and after.
+- **[Windows Server and Active Directory](https://github.com/xJustinW/Windows-Server-and-Active-Directory):** I installed Windows Server 2022 in a virtual machine, gave it a static IP address and made it the domain controller for a new domain.
+- **[Splunk Enterprise Home Lab](https://github.com/xJustinW/Splunk-Enterprise-Home-Lab):** Using sample data, I wrote a search that charts failed logins by user over time, then built a dashboard.
 
-[<img align="left" alt="JoshMadakor | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
+## Home lab and hardware
 
-[linkedin]: https://www.linkedin.com/in/justin-walker-8b832b2a9/
+- I built and maintain a Proxmox server on a mini PC at home that runs Docker containers.
+- I assembled my own PC from individual parts.
+
+## Security lab and coursework
+
+- **[Malware Analysis Lab](https://github.com/xJustinW/Malware-Analysis-Lab):** I examined suspicious files in a Windows virtual machine cut off from the network.
+- **[SQL Queries: Applying Filters](https://github.com/xJustinW/SQL-Queries-Applying-Filters):** Coursework from the Google Cybersecurity Certificate.
+
+## Contact
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/justin-walker-8b832b2a9/)
